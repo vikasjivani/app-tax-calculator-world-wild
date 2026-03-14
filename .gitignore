@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Build outputs (APK / AAB) - do not commit binary builds
+*.apk
+*.aab
+
+# Play Store assets (screenshots, feature graphics) - keep out of source control
+FeatureGraphic_*.png
+Screenshot_*.png
